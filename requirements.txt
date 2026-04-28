@@ -1,0 +1,2 @@
+aiopath==0.6.13
+aioshutil==1.6
